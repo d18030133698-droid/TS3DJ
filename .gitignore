@@ -1,0 +1,16 @@
+bin/
+obj/
+deps/
+dist/
+runtime/
+*.key
+*.zip
+settings*.json
+settings.tmp
+.env*
+*.user
+*.log
+.vs/
+.vscode/
+Music/*
+!Music/试音.flac
